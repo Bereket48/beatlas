@@ -1,1 +1,87 @@
-.atlas-banner{position:relative;isolation:isolate;min-height:clamp(350px,36vw,510px);display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line);background:#1d3643}.banner-art,.banner-shade{position:absolute;inset:0;z-index:-1}.banner-art{background-size:cover;background-position:center 44%;animation:banner-in .55s ease-out}@keyframes banner-in{from{opacity:.4}to{opacity:1}}.banner-shade{background:linear-gradient(90deg,#0c1725fa 0%,#0c1725e8 27%,#0c17256b 60%,#0c17251c),linear-gradient(0deg,#101b29dd,transparent 36%)}.banner-content{margin:0 clamp(24px,5vw,85px);max-width:min(700px,78vw);position:relative;padding:46px 0 66px}.banner-content h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(36px,4.8vw,69px);font-weight:500;line-height:1.08;margin:15px 0;letter-spacing:-.04em}.banner-content h1 em{color:var(--gold);font-style:italic}.banner-content p{color:#d1d9dc;font-size:clamp(14px,1.45vw,18px);line-height:1.6;max-width:520px;margin:10px 0 22px}.banner-content .banner-meta{color:var(--gold);font-size:13px;margin-bottom:8px}.banner-overview{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}.banner-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.banner-actions .secondary-button{background:#101b29aa;border-color:#b9c8d36b}.banner-explore{color:var(--ivory);background:none;border:none;padding:12px 0;font-size:13px;text-decoration:underline;text-underline-offset:4px}@media(max-width:700px){.banner-content{max-width:100%;padding:35px 0 75px}.banner-shade{background:linear-gradient(90deg,#0c1725ef,#0c172580),linear-gradient(0deg,#101b29b2,transparent 45%)}.banner-actions{gap:8px}.banner-actions button{padding:10px 12px;font-size:12px}}
+.atlas-banner {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(460px, 43vw, 650px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  background-color: #1d3643;
+  background-size: cover;
+  background-position: center 44%;
+}
+.banner-art, .banner-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.banner-art {
+  background-size: cover;
+  background-position: center 44%;
+  animation: banner-in .55s ease-out;
+}
+@keyframes banner-in { from { opacity: 0 } to { opacity: 1 } }
+.banner-shade {
+  background: linear-gradient(90deg, #0c1725fa 0%, #0c1725e8 27%, #0c17256b 65%, #0c17251c),
+              linear-gradient(0deg, #101b29dd, transparent 36%);
+}
+.banner-content {
+  margin: 0 clamp(24px, 5vw, 85px);
+  max-width: min(680px, 85vw);
+  position: relative;
+  padding: 48px 0 54px;
+}
+.banner-content h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(38px, 5.1vw, 82px);
+  font-weight: 500;
+  line-height: 1.08;
+  margin: 0 0 18px;
+  letter-spacing: -.04em;
+}
+.banner-content h1 em { color: var(--gold); font-style: italic; }
+.banner-intro {
+  color: #d1d9dc;
+  font-size: clamp(14px, 1.45vw, 18px);
+  line-height: 1.6;
+  max-width: 520px;
+  margin: 0 0 26px;
+}
+.banner-feature { margin: 0 0 20px; }
+.banner-feature h2 {
+  font-size: clamp(19px, 2vw, 29px);
+  line-height: 1.2;
+  margin: 6px 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.banner-meta { color: #d1d9dc; font-size: 13px; margin: 0; }
+.banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.banner-actions .secondary-button { background: #101b29aa; border-color: #b9c8d36b; }
+.banner-explore {
+  color: var(--ivory);
+  background: none;
+  border: none;
+  padding: 12px 0;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 700px) {
+  .atlas-banner { min-height: 450px; }
+  .banner-content { max-width: 100%; padding: 40px 0 44px; }
+  .banner-shade {
+    background: linear-gradient(90deg, #0c1725ef, #0c17259c),
+                linear-gradient(0deg, #101b29b2, transparent 45%);
+  }
+  .banner-intro { margin-bottom: 20px; }
+  .banner-feature { margin-bottom: 16px; }
+  .banner-actions { gap: 8px; }
+  .banner-actions button { padding: 10px 12px; font-size: 12px; }
+  .banner-actions .banner-explore { padding-left: 0; }
+}

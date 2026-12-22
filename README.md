@@ -5,9 +5,10 @@ Discover the world through film. beAtlas is an educational film-discovery applic
 ## Features
 
 - Bounded dynamic G-rated documentary discovery with editorial seeds and metadata from TMDB.
+- On-demand country-specific legal full-film availability from TMDB/JustWatch, with free, ad-supported, subscription, rental and purchase options. Playback takes place on external services.
 - Category browsing, ranked word-start and whole-word search with phrase matching, plural normalization, accent handling and one-edit typo fallback, and film details.
 - Local My list persistence and accessible horizontal film collections.
-- Widescreen inline YouTube trailer playback, a randomly selected featured film on refresh, and separate film details.
+- Widescreen inline YouTube trailer playback, a fixed brand headline with a randomly selected featured film on refresh, and separate film details.
 
 ## Technology
 

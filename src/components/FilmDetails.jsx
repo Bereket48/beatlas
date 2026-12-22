@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { imageUrl, categories } from "../utils/catalogue";
+import WatchProviders from "./WatchProviders";
 export default function FilmDetails({ movie, onClose, onSave, saved, onPlay }) {
   const dialog = useRef(null);
   useEffect(() => { const el = dialog.current; if (!el.open) el.showModal(); return () => { if (el.open) el.close(); }; }, []);
@@ -16,6 +17,7 @@ export default function FilmDetails({ movie, onClose, onSave, saved, onPlay }) {
         </div>
         <p>{movie.overview || "No synopsis available."}</p>
         {!movie.trailer && <p className="muted">No eligible official trailer available.</p>}
+        <WatchProviders movie={movie}/>
       </div>
     </div>
   </dialog>;

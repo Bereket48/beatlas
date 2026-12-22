@@ -81,3 +81,9 @@ export function fetchCatalogue({refresh=false,savedIds=[]}={}) {
   })();
   return pending;
 }
+
+export async function fetchWatchProviders(movieId) {
+  if (!configured || !Number.isInteger(movieId) || movieId <= 0) throw new Error("Unavailable");
+  const {data} = await axios.get("/movie/" + movieId + "/watch/providers",{timeout,params});
+  return data?.results || {};
+}
