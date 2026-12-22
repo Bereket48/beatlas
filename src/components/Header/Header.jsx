@@ -1,52 +1,13 @@
-//Used rafce for arrow function than rfce
-import React from "react";
 import "./header.css";
-import netflixLogo from "../../assets/images/netflix_rep.svg"
 import SearchIcon from "@mui/icons-material/Search";
-import AccountBoxIcon from "@mui/icons-material/AccountBox";
-import NotificationsNoneIcon from "@mui/icons-material/Notifications";
-import ArrowDropDownIcon from "@mui/icons-material/ArrowDropDownCircleOutlined";
-
-const Header = () => {
-  return (
-    <>
-      <div className="header_outer_container">
-        <div className="header_container">
-          {/* navbar navbar-dark bg-dark px-3
-        <span className="navbar-brand mb-0 h1">Netflix Clone</span> */}
-          <div className="header_left">
-            <ul>
-              <li>
-                <img src={netflixLogo} alt="Netflix Logo" width="100" />
-              </li>
-              <li>TVShows</li>
-              <li>Home</li>
-              <li>Movies</li>
-              <li>Latest</li>
-              <li>MyList</li>
-              <li>Browse by Languages</li>
-            </ul>
-          </div>
-          <div className="header_right row">
-            <ul>
-              <li className="col">
-                <SearchIcon />
-              </li>
-              <li className="col">
-                <NotificationsNoneIcon />
-              </li>
-              <li className="col">
-                <AccountBoxIcon />
-              </li>
-              <li className="col">
-                <ArrowDropDownIcon />
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </>
-  );
-};
-
-export default Header;
+import BookmarkBorderIcon from "@mui/icons-material/BookmarkBorder";
+export default function Header({ query, setQuery, mode, setMode, savedCount, reset }) {
+  return <header className="atlas-header">
+    <a className="wordmark" href="#" onClick={reset} aria-label="beAtlas home"><span className="brand-mark" aria-hidden="true">✦</span><span><em>be</em>Atlas</span></a>
+    <nav aria-label="Primary navigation">
+      <button className={mode === "discover" ? "active" : ""} onClick={() => setMode("discover")}>Discover</button>
+      <button className={mode === "saved" ? "active" : ""} onClick={() => setMode("saved")}><BookmarkBorderIcon fontSize="small"/> My list {savedCount > 0 && <small>{savedCount}</small>}</button>
+    </nav>
+    <label className="atlas-search"><SearchIcon fontSize="small"/><input type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="Search films or topics" aria-label="Search curated films"/></label>
+  </header>;
+}

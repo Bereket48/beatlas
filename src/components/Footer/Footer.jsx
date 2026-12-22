@@ -1,56 +1,7 @@
-import React from "react";
 import "./footer.css";
-import FacebookOutlinedIcon from "@mui/icons-material/FacebookOutlined";
-import InstagramIcon from "@mui/icons-material/Instagram";
-import YouTubeIcon from "@mui/icons-material/YouTube";
-const Footer = () => {
-  return (
-    <>
-      <div className="footer_outer_container">
-        <div className="footer_inner_container">
-          <div className="footer_icons">
-            <FacebookOutlinedIcon />
-            <InstagramIcon />
-            <YouTubeIcon />
-          </div>
-          <div className="footer_data">
-            <div>
-              <ul>
-                <li>Audio Description</li>
-                <li>Investor Relations</li>
-                <li>Legal Notice</li>
-              </ul>
-            </div>
-            <div>
-              <ul>
-                <li>Help Center</li>
-                <li>Jobs</li>
-                <li>Cookie Preferences</li>
-              </ul>
-            </div>
-            <div>
-              <ul>
-                <li>Gift Cards</li>
-                <li>Terms of Use</li>
-                <li>Corporate Information</li>
-              </ul>
-            </div>
-            <div>
-              <ul>
-                <li>Media Center</li>
-                <li>Privacy</li>
-                <li>Contact Us</li>
-              </ul>
-            </div>
-          </div>
-          <div className="service_code">
-            <p>Service Code</p>
-          </div>
-          <div>&copy; 1997-2025 Netflix-c, Inc.</div>
-        </div>
-      </div>
-    </>
-  );
-};
-
-export default Footer;
+export default function Footer() {
+  return <footer className="atlas-footer">
+    <div><span className="wordmark"><span className="brand-mark">✦</span><span><em>be</em>Atlas</span></span><p>Discover the world through film.</p></div>
+    <div className="footer-info"><a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer"><img className="tmdb-logo" src="https://www.themoviedb.org/assets/2/v4/logos/v2/blue_square_2-d537fb228cf3ded904ef09b136fe3fec72548ebc1fea3fbbd1ad9e36364db38b.svg" alt="TMDB" onError={e => {e.currentTarget.style.display="none";}} /></a><p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p><a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">Film data and artwork provided by TMDB ↗</a><p>Independent educational film discovery project by Bereket Abate Gugsa.</p></div>
+  </footer>;
+}

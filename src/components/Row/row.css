@@ -1,34 +1,5 @@
-.row_poster {
-  width: 100%;
-  object-fit: contain;
-  max-height: 100px;
-  transition: transform 450ms;
-  margin-right: 10px;
-}
+.film-row,.results-section{margin:30px 0 38px}.row-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}.row-heading h2{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:25px;margin:0}.row-controls{display:flex;gap:6px}.row-controls button{width:32px;height:32px;border:1px solid var(--line);color:var(--ivory);background:var(--panel);font-size:22px;border-radius:4px;line-height:1}.row-controls button:hover{border-color:var(--gold)}.film-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:3px 2px 10px;scrollbar-width:thin;scrollbar-color:#485669 transparent}.film-track .film-card{flex:0 0 clamp(220px,24vw,320px);scroll-snap-align:start}.film-card{position:relative;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:8px;transition:transform .2s,border-color .2s}.film-card:hover,.film-card:focus-within{transform:translateY(-2px);border-color:var(--gold)}.film-open{display:block;text-align:left;width:100%;padding:0;outline:none;background:transparent;color:var(--ivory);border:0}.film-open:focus-visible{outline-offset:-4px}.film-art{position:relative;aspect-ratio:16/9;overflow:hidden;background:#263848;display:grid;place-items:center;color:var(--gold);font-size:35px}.film-art img{height:100%;width:100%;object-fit:cover;transition:transform .35s ease}.film-card:hover .film-art img{transform:scale(1.05)}.age-label{position:absolute;left:10px;top:10px;border-radius:3px;font-size:11px;font-weight:700;border:1px solid #fff8;padding:2px 7px;background:#0c1725d8;color:#faf4e8}.film-meta{padding:14px 42px 13px 14px}.film-meta h3{font-size:15px;font-weight:700;line-height:1.35;margin:0 0 5px;overflow-wrap:anywhere}.film-meta p{font-size:12px;color:var(--muted);margin:0}.save-button{position:absolute;bottom:16px;right:12px;width:28px;height:28px;border-radius:50%;background:#172536;color:var(--ivory);border:1px solid var(--line);font-size:20px;line-height:1}.save-button:hover,.save-button.saved{color:var(--gold);border-color:var(--gold)}@media(max-width:600px){.film-track .film-card{flex-basis:230px}.film-meta{padding:10px 36px 10px 10px}.film-meta h3{font-size:14px}.save-button{bottom:10px;right:7px}}
+.film-meta{padding-right:80px;min-height:65px}.card-actions{position:absolute;right:10px;bottom:14px;display:flex;gap:6px;align-items:center}.card-actions .save-button,.info-button{position:static;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ivory);padding:0;font-size:18px;line-height:1}.card-actions .saved,.info-button:hover{color:var(--gold);border-color:var(--gold)}.card-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;padding-left:3px;width:48px;height:48px;border-radius:50%;background:#0b1524b8;border:1px solid #ffffff90;color:white;font-size:17px;transition:background .2s,transform .2s}.film-open:hover .card-play,.film-open:focus-visible .card-play{background:var(--gold);color:#101b29;transform:translate(-50%,-50%) scale(1.08)}.film-card.playing{border-color:var(--gold)}.row-controls button:disabled{opacity:.3}
+@media(max-width:600px){.film-meta{padding-right:64px}.card-actions{right:6px;bottom:10px;gap:4px}.card-actions .save-button,.info-button{width:25px;height:25px;font-size:16px}}
 
-.row_posters {
-  display: flex;
-  overflow-y: hidden;
-  overflow-x: scroll;
-  padding: 20px;
-}
-
-.row_posters::-webkit-scrollbar {
-  display: none;
-}
-
-.row_poster:hover {
-  transform: scale(1.08);
-}
-.row_posterLarge {
-  max-height: 250px;
-}
-.row_posterLarge:hover {
-  transform: scale(1.09);
-}
-.row {
-  /* margin-left: 20px; */
-  color: white;
-  background-color: black;
- 
-}
+.trailer-unavailable{position:absolute;bottom:8px;left:8px;padding:5px 8px;font-size:11px;background:#101b29e8;color:var(--ivory);border-radius:4px}

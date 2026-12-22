@@ -1,6 +1,5 @@
 {
-  "homepage": "https://Bereket48.github.io/netflicx-clone",
-  "name": "netflix-clone",
+  "name": "beatlas",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,7 +8,8 @@
     "predeploy": "npm run build",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
@@ -17,8 +17,6 @@
     "@mui/icons-material": "^7.1.0",
     "@mui/material": "^7.1.0",
     "axios": "^1.9.0",
-    "bootstrap": "^5.3.6",
-    "movie-trailer": "^3.2.2",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-youtube": "^10.1.0"

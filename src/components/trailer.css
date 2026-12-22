@@ -1,0 +1,15 @@
+/* Main is the page-width query container, so embedded videos escape the
+   collection's side padding without creating horizontal scrollbar overflow. */
+main{container-type:inline-size;overflow-anchor:none}
+.trailer-region{width:100%;width:100cqw;margin:16px 0 24px;margin-inline:calc((100% - 100cqw)/2);min-width:0;background:var(--bg);border:0;border-radius:0;outline:none;overflow:visible}
+.trailer-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px clamp(16px,5vw,85px);background:var(--bg)}
+.trailer-heading h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(19px,2.2vw,28px);font-weight:500;margin:0 0 3px}
+.trailer-heading p{color:var(--muted);font-size:12px;margin:0}
+.trailer-heading button{border:0;background:transparent;color:var(--ivory);padding:8px 10px}
+.trailer-heading button:hover{color:var(--gold)}
+.trailer-frame{width:100%;aspect-ratio:16/9;background:var(--bg)}
+.trailer-frame>div,.trailer-frame iframe{width:100%;height:100%;display:block;border:0}
+.trailer-error{padding:28px;text-align:center;min-height:130px}
+.film-grid>.trailer-region{grid-column:1/-1}
+@media(max-width:600px){.trailer-heading{padding:8px 12px}}
+html{overflow-anchor:none}
